@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preview celular | Café Volkano</title>
+  <style>
+    :root{--red:#8b1418;--cream:#f7f2ea;--coffee:#2d1d17;--white:#fff;--display:Georgia,'Times New Roman',serif;--text:'Trebuchet MS',Arial,sans-serif}
+    *{box-sizing:border-box} body{margin:0;min-height:100vh;display:grid;place-items:center;padding:28px 14px;background:radial-gradient(circle at 20% 18%,rgba(139,20,24,.14),transparent 32%),radial-gradient(circle at 80% 80%,rgba(72,173,63,.13),transparent 28%),var(--cream);font-family:var(--text);color:var(--coffee)}
+    main{width:min(100%,980px);display:grid;gap:22px;justify-items:center}.info{text-align:center;max-width:420px}.info img{width:160px;margin:0 auto 10px}.info h1{margin:0 0 7px;color:var(--red);font-family:var(--display);font-size:clamp(1.55rem,5.5vw,2.25rem);letter-spacing:.07em;line-height:.98}.info p{margin:0;font-weight:900;line-height:1.35;font-size:.95rem}.phone{position:relative;width:min(92vw,430px);aspect-ratio:430/900;padding:16px;border-radius:48px;background:linear-gradient(145deg,#1d1512,#050403 75%);box-shadow:0 30px 80px rgba(45,16,12,.3)}.phone:before{content:'';position:absolute;top:13px;left:50%;z-index:3;width:118px;height:27px;border-radius:0 0 18px 18px;background:#050403;transform:translateX(-50%)}.phone:after{content:'';position:absolute;inset:6px;border:1px solid rgba(255,255,255,.12);border-radius:42px;pointer-events:none}.screen{width:100%;height:100%;overflow:hidden;border-radius:36px;background:var(--cream)}iframe{display:block;width:100%;height:100%;border:0;background:var(--cream)}.hint{margin:12px 0 0;padding:10px 16px;border-radius:999px;background:var(--red);color:var(--white);font-size:.82rem;font-weight:900;letter-spacing:.05em;text-align:center}@media(min-width:900px){body{padding:42px}main{grid-template-columns:.9fr 1.1fr;align-items:center}.info{text-align:left;justify-self:end}.info img{margin-left:0}}
+  </style>
+</head>
+<body>
+  <main>
+    <section class="info">
+      <img src="assets/logo-red.png" alt="Café Volkano" />
+      <h1>Preview móvil</h1>
+      <p>La landing se muestra dentro de una pantalla de celular. Desliza dentro del teléfono para revisar toda la página.</p>
+    </section>
+    <section aria-label="Mockup de celular con landing Café Volkano">
+      <div class="phone"><div class="screen"><iframe src="index.html" title="Landing page móvil Café Volkano"></iframe></div></div>
+      <p class="hint">Desliza dentro de la pantalla</p>
+    </section>
+  </main>
+</body>
+</html>
